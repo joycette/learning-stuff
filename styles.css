@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.frame {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.0231;
+  color: black;
+  overflow: clip;
+  position: relative;
+  border-radius: 38px;
+  width: 100%;
+  max-width: 1358px;
+  min-height: 856px;
+  padding: 234px 104px 80px;
+  background: linear-gradient(199.219deg, rgb(197, 208, 232) 21.494%, rgb(255, 255, 255) 76.928%);
+}
+
+.bio-block {
+  max-width: 467px;
+  margin-bottom: 68px;
+}
+
+.bio-block:last-child {
+  margin-bottom: 0;
+}
+
+.bio-block .name {
+  font-weight: 700;
+}
+
+.bio-block .description {
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .frame {
+    padding: 80px 32px 60px;
+    min-height: auto;
+  }
+
+  .bio-block {
+    margin-bottom: 48px;
+  }
+}
